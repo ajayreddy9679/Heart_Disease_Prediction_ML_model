@@ -7,7 +7,7 @@ model=joblib.load("model.pkl")
 
 
 st.title("Heart Disease Prediction App")
-st.subheader("A machine learning model forPrediction")
+st.subheader("A machine learning model for Prediction")
 st.write("Hey this is Ajay")
 
 # taking all inputs from users
